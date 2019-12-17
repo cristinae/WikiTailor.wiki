@@ -1,3 +1,11 @@
+## Comparision of Wikitailor (WT) and Wikiextractor (WE)
+
+Should we also consider Matt Mahoney perl script? (no document-level info preserved there)
+https://github.com/facebookresearch/fastText/blob/master/wikifil.pl
+
+Main differences:
+* WT does sentence splitting, WE does not
+* 
 
 [lan]-WT: Extraction done with Wikitailor 
 
